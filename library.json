@@ -1,0 +1,25 @@
+{
+  "name": "zModuleHost",
+  "version": "1.0.0",
+  "description": "FreeRTOS-based module hosting system with runlevel support for ESP32",
+  "keywords": "freertos, modules, tasks, runlevel, esp32, task-management, initialization",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zmeiresearch/zModuleHost.git"
+  },
+  "authors": [
+    {
+      "name": "Ivan Vasilev",
+      "email": "ivan@zmei-research.eu",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/zmeiresearch/zModuleHost",
+  "dependencies": {
+    "zmeiresearch/zGlobals": "https://github.com/zmeiresearch/zGlobals.git",
+    "zmeiresearch/zLogger": "https://github.com/zmeiresearch/zLogger.git"
+  },
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
